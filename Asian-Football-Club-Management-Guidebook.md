@@ -17,149 +17,129 @@ As the adage goes, it takes money to make money. The team behind a club's financ
 Clubs often conduct their operations with limited financial resources, which mean that it is essential that these scarce dollars are managed responsibly. The club's treasurer is the key person responsible for managing the club's finances. This document provides a guide to the role of the club treasurer and other useful information for managing a club's finances.
 
 ## Table of Contents
-1. [Role of the treasurer](#Role-of-the-treasurer)
-2. [Things to consider after appointing the treasurer]
-3. [Accounting stationery]
-4. [Bank accounts]
-5. [Cashbooks]
-6. [Bank reconciliation]
-7. [Creditors and debtors]
-8. [Petty cash]
-9. [Budget as a management tool]
-10. [Who should be involved in preparing the budget?]
-11. [Cash flow]
-12. [Preparing a budget]
-13. [Budgets and monitoring performance]
-14. [Budget items list]
-15. [Club budget template]
-16. [Methods of reporting]
-17. [Accounting systems]
-18. [Cash or accrual accounting]
-19. [Monthly report]
-20. [Budget-related report]
-21. [Annual financial report]
-22. [Annual income and expenditure statement]
-23. [Annual statement of assets and liabilities]
-24. [Using reports]
-25. [Cost of Goods Sold]
-26. [Delegating responsibility and control]
-27. [Purchasing control]
-28. [Depreciation]
-29. [Payroll]
-30. [WorkCover]
-31. [Insurance]
-32. [Tax]
-33. [Goods and Services Tax (GST)]
-34. [Non-profit sub-entities]
-35. [Fundraising activities treated as input taxed]
-36. [Pay As You Go (PAYG) system]
-37. [Withholding from employees]
-38. [Exemptions from withholding]
-39. [Reporting tax withheld]
-40. [Fringe Benefits Tax (FBT)]
-41. [Business Activity Statements (BAS)]
-42. [Employment records]
-43. [Superannuation Guarantee Levy]
-44. [Appointing the auditor]
-45. [Statutory requirements and other reporting compliance]
-46. [Pitfalls in money management]
-47. [Where does the money go?]
-48. [How can these faults be avoided?]
-49. [League/association financial requirements]
-50. [Checklist for managing your club’s finances]
-51. [Conclusion]
+1. [Role of the Treasurer](#Role-of-the-Treasurer)
+2. [Things To Consider After Appointing the Treasurer](#Things-to-consider-after-appointing-the-treasurer)
+3. [Accounting Stationery](#Accounting-Stationery)
+4. [Bank Accounts](#Bank-Accounts)
+5. [Cashbooks](#Cashbooks)
+6. [Bank Reconciliation](#Bank-Reconciliation)
+7. [Creditors and Debtors](#Creditor-and-Debtors)
+8. [Petty Cash](#Petty-cash)
+9. [Budget as a Management Tool](#Budget-as-a-management-tool)
+10. [Who should be involved in budget preparation?](#Who-should-be-involved-budget-preparation)
+11. [Cash flow](#Cash-flow)
+12. [Preparing a budget](#Preparing-a-Budget)
+13. [Budgets and monitoring performance](#Budgets-and-monitoring-performance)
+14. [Budget items list](#Budget-Items-List)
+15. [Club budget template](#Club-Budget-Template)
+16. [Methods of reporting](#Methods-of-Reporting)
+17. [Accounting systems](#Accounting-Systems)
+18. [Cash or accrual accounting](#Cash-or-Accrual-Accounting)
+19. [Monthly Reports](#Monthly-Reports)
+20. [Budget-related Reports](#Budget-related-reports)
+21. [Annual financial report](#Annual-Financial-Report)
+22. [Annual income and expenditure statement](#Annual-Income-and-Expenditure-Statement)
+23. [Annual statement of assets and liabilities](#Annual-Statement-of-Assets-and-Liabilities)
+24. [Using reports](#Using-Reports)
+25. [Cost of Goods Sold](#Cost-of-Goods-Sold)
+26. [Delegating responsibility and control](#Delegating-Responsibility-and-Control)
+27. [Purchasing Control](#Purchasing-Control)
+28. [Depreciation](#Depreciation)
+29. [Payroll](#Payroll)
+30. [WorkCover](#WorkCover)
+31. [Insurance](#Insurance)
+32. [Tax](#Tax)
+33. [Goods and Services Tax](#Goods-and-Services-Tax)
+34. [Non-profit sub-entities](#Non-profit-Sub-entities)
+35. [Fundraising activities treated as input taxed](#Fundraising-activities-treated-as-nput-taxed)
+36. [Pay As You Go (PAYG) system](#[Pay-As-You-Go-(PAYG)-system)
+37. [Withholding from employees](#Withholding-From-Employees)
+38. [Exemptions from withholding](#Exemptions-from-withholding)
+39. [Reporting tax withheld](#Reporting-Tax-Witheld)
+40. [Fringe Benefits Tax](#Fringe-Benefits-Tax)
+41. [Business Activity Statements](#Business-Activity-Statements)
+42. [Employment Records](#Employment-Records)
+43. [Superannuation Guarantee Levy](#Superannuation-Guarantee-Levy)
+44. [Appointing the Auditor](#Appointing-the-Auditor)
+45. [Statutory requirements and other reporting compliance](#Statutory-requirements-and-other-reporting-compliance)
+46. [Pitfalls in money management](#Pitfalls-in-money-management)
+47. [Where does the money go?](#Where-does-the-money-go-?)
+48. [How can these faults be avoided?](#How-can-these-faults-be-avoided-?)
+49. [Association Financial Requirements](#Association-Financial-Requirements)
+50. [Checklist for Managing Your Club’s Finances](#Checklist-for-Managing-Your-Club’s-Finances)
+51. [Conclusion](#Conclusion)
 
 ### Role of the treasurer
 The treasurer is the financial watchdog of a football club. With a keen eye for detail, the person commissioned with the role is trained rigorously follow and keep track of the money trail. A treasurer's functions usually vary from club to club, depending on its size and stature.
 
-TREASURER RESPONSIBILITIES (can be made into graphics)
-PAYMENTS
-➢ Making and receiving payments
-➢ Issuing receipts
-➢ Depositing received cash payments
-FINANCIAL RECORDS
-➢ Updating financial records (income and expenditure) in a timely fashion
-➢ Ensuring all financial transactions are accounted for
-➢ Implementing a control system that promptly detects the possible siphoning of
+#### Treasurer Responsibilities
+#### Payment
+* Making and receiving payments
+* Issuing receipts
+* Depositing received cash payments
+#### Financial Records
+* Updating financial records (income and expenditure) in a timely fashion
+* Ensuring all financial transactions are accounted for
+* Implementing a control system that promptly detects the possible siphoning of
 funds
-BANKING
-➢ Being one of two signatories on club cheques
-➢ Reconciling bank accounts on a regular basis (at least once a month)
-➢ Being a reliable custodian of money
-➢ Handling bank loans, overdraft facilities and mortgages
+#### Banking
+* Being one of two signatories on club cheques
+* Reconciling bank accounts on a regular basis (at least once a month)
+* Being a reliable custodian of money
+* Handling bank loans, overdraft facilities and mortgages
 
-ACCOUNTING
-➢ Providing invoices for approved procurement of goods or services
-➢ Keeping up to date with club’s financial position
-➢ Outlining yearly budgets
-➢ Presenting annual financial accounts for auditing purposes
-➢ Filing annual returns and statement of accounts with the Commission for
-Corporate Affairs
-ANNUAL REPORTS
-➢ Drafting annual reports
-➢ Preparing and presenting financial statements at committee meetings
-➢ Breaking down club’s cash flow to the management committee
-FINANCIAL PLANNING
-➢ Handling investments
-➢ Using excess funds as investments
-➢ Identifying prospective sources of income and expenditure for upcoming calendar
-year
-TAXES
-➢ Handling tax returns
-➢ Complying with good and services tax (GST)
-➢ Ensuring validity of invoices
+#### Accounting
+* Providing invoices for approved procurement of goods or services
+* Keeping up to date with club’s financial position
+* Outlining yearly budgets
+* Presenting annual financial accounts for auditing purposes
+* Filing annual returns and statement of accounts with the commission for corporate aAffairs
+#### Annual Reports
+* Drafting annual reports
+* Preparing and presenting financial statements at committee meetings
+* Breaking down club’s cash flow to the management committee
+#### Financial Planning
+* Handling investments
+* Using excess funds as investments
+* Identifying prospective sources of income and expenditure for upcoming calendar year
+#### Taxes
+* Handling tax returns
+ * Complying with good and services tax (GST)
+* Ensuring validity of invoices
 
-2. Treasurer traits and functions
-There is a correlation between the traits and functions of a treasurer. Trusted
-with the reins of a club’s financial management, a treasurer should possess
-qualities that enable him or her to ensure that the company’s financial position
-remains in good standing.
-CAN BE MADE INTO GRAPHICS
+### Treasurer Traits and Functions
+There is a correlation between the traits and functions of a treasurer. Trusted with the reins of a club’s financial management, a treasurer should possess qualities that enable him or her to ensure that the company’s financial position remains in good standing.
 
-TRAITS FUNCTIONS
-Integrity
-Responsible
+| Traits | Functions |
+--- | --- |
+| Integrity | Zero tolerance for misappropriation
+| Responsible | Capable of handling large amounts of cash |
+| Observant | Eye for detail |
+| Methodical | Keeping track of cash flow |
+| Good communicator | Proficient writing/speaking skills |
+| Good timekeeper | Ensuring up-to-date records |
+| Reliable | Always available for adhoc matters |
 
-Observant
 
-Zero tolerance for misappropriation
-Capable of handling large amounts of
+### Accounting Stationery
+In order to successfully fulfil their role as club treasurer, treasurers will need the following items of stationery:
+* Cheque books.
+* A numbered receipt book with carbon copy page.
+* A file for accounts payable.
+* A file to store receipts from accounts paid.
+* Tax invoices (for GST registered clubs).
+* Bank deposit books.
+* A cashbook or general ledger.
+* Account forms for members’ subscriptions.
+* File of orders placed with suppliers.
+* A file to store bank statements. (a statement of the club’s account at a bank)
+* A petty cash payment voucher/book.
 
-cash
-Eye for detail
-
-Methodical
-Good communicator
-Good timekeeper
-Reliable
-
-Keeping track of cash flow
-Proficient writing/speaking skills
-Ensuring up-to-date records
-Always available for adhoc matters
-
-3. Accounting stationery
-In order to successfully fulfil their role as club treasurer, treasurers will need the
-following items of stationery:
-➢ Cheque books.
-➢ A numbered receipt book with carbon copy page.
-➢ A file for accounts payable.
-➢ A file to store receipts from accounts paid.
-➢ Tax invoices (for GST registered clubs).
-➢ Bank deposit books.
-➢ A cashbook or general ledger.
-➢ Account forms for members’ subscriptions.
-➢ File of orders placed with suppliers.
-➢ A file to store bank statements. (a statement of the club’s account at a bank)
-➢ A petty cash payment voucher/book.
-
-4. Bank accounts
-Most football clubs, amateur or professional, primarily prefer to utilise cheque and
-savings accounts. When opening a bank account, several customary forms of
-identification are required when submitting an application form, such as driver&#39;s license,
+### Bank Accounts
+Most football clubs, amateur or professional, primarily prefer to utilise cheque and savings accounts. When opening a bank account, several customary forms of identification are required when submitting an application form, such as driver's license,
 birth certificate and passport.
 
-Cheque account
+### Cheque Account
 It is imperative to stick to the basics when writing cheques.
 ➢ Write full name of payee
 ➢ If cheque is to be paid exclusively to a payee, cross out “or bearer” and “not
@@ -167,23 +147,19 @@ negotiable”
 ➢ Ensure accuracy of date to avoid illegal implications of post-dating
 ➢ Total amount should be shown in written and numerical forms
 
-➢ Write club’s postal address on the back of cheque, together with the
-invoice/account number
+➢ Write club’s postal address on the back of cheque, together with the invoice/account number
 ➢ Fill in the butt as a crosscheck for your monthly bank statements
-➢ Two authorised signatories, including that of the treasurer’s, must be on cheque
+➢ Two authorised signatories, including that of the treasurer’s, must be on the cheque
 ➢ Always obtain receipts upon payments
 
-Savings account
-Opening a savings account for a football club at a bank is a straightforward process. It is
-similar to starting a personal account; the same rules apply.
-➢ Choose a bank that is conveniently accessible, ideally one that is located close to
-the club’s base
+### Savings Account
+Opening a savings account for a football club at a bank is a straightforward process. It is similar to starting a personal account; the same rules apply.
+➢ Choose a bank that is conveniently accessible, ideally one that is located close to the club’s base
 ➢ Bring along forms of identification (driver’s licence/identification card/passport)
 ➢ Bring along initial deposit required (depends on bank) to start a new account
 ➢ Preferably, opt for a bank that offers no-fee for both savings and checking
 accounts
-➢ Select a bank that operates on extended hours/weekends to accommodate
-urgent needs
+➢ Select a bank that operates on extended hours/weekends to accommodate urgent needs
 ➢ Complete all the necessary paperwork and open the account under the club’s
 name
 ➢ Include all names of individuals who will need account access - typically club
