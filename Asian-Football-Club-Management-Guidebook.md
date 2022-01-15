@@ -1,96 +1,77 @@
+
 # Club Management
-Clubs are an integral part of the football ecosystem. This document on club management broadly includes key types of information your club may need to run its operation. It covers your club&#39;s members, staff and the local community. This document assists clubs by providing some ideas for fundraising, sponsorships and grants, as well as a look into general financial management and governance.
+## Overview
+Clubs are an integral part of the football ecosystem. This document on club management broadly includes key types of information your club may need to run its operation. It covers your club members, staff and the local community. This document assists clubs by providing some ideas for fundraising, sponsorships and grants, as well as a look into general financial management and governance.
 
-## What is a Football Club?
-###Overview
-Football has transcended the sport. It has become a business, one that continues to
-grow exponentially through the years. The game now runs on numbers, and the
-numbers can sometimes be shocking as billions of dollars are pumped into the business
-of modern day football. However, only the cream of the crop enjoy a luxury that allows
-them to spend at such lavish scales. In reality, for most clubs, it is a struggle to survive
-the fight.
+### What is a Football Club?
+Football has transcended the sport. It has become a business, one that continues to grow exponentially through the years. The game now runs on numbers, and the numbers can sometimes be shocking as billions of dollars are pumped into the business of modern day football. However, only the cream of the crop enjoy a luxury that allows them to spend at such lavish scales. In reality, for most clubs, it is a struggle to survive the fight.
 
-The Business of Football
-A majority of football clubs are made to work on shoe-string budgets, drawing in
-revenues from wherever possible to foot the operating costs of a football club. From
-affording hefty wages to paying the groundsmen, a club&#39;s expenditure runs across the
+### The Business of Football
+A majority of football clubs are made to work on shoe-string budgets, drawing in revenues from wherever possible to foot the operating costs of a football club. From affording hefty wages to paying the groundsmen, a club's expenditure runs across the
 board.
 
-Footballing Finance
-As the adage goes, it takes money to make money. The team behind a club&#39;s finances
-is usually spearheaded by its treasurer, and is tasked with making sense of the
-seemingly senseless, taking into account a plethora of aspects such as financial
-management, taxes, annual reports, sponsorships, endorsements, merchandise,
-advertising, and fundraising, to name a few.
+### Football Finance
+As the adage goes, it takes money to make money. The team behind a club's finances is usually spearheaded by its treasurer, and is tasked with making sense of the seemingly senseless, taking into account a plethora of aspects such as financial management, taxes, annual reports, sponsorships, endorsements, merchandise, advertising, and fundraising, to name a few.
 
-Club Financial Management
-Clubs often conduct their operations with limited financial resources, which mean that it
-is essential that these scarce dollars are managed responsibly. The club&#39;s treasurer is
-the key person responsible for managing the club&#39;s finances. This document provides a
+### Club Financial Management
+Clubs often conduct their operations with limited financial resources, which mean that it is essential that these scarce dollars are managed responsibly. The club's treasurer is the key person responsible for managing the club's finances. This document provides a guide to the role of the club treasurer and other useful information for managing a club's finances.
 
-guide to the role of the club treasurer and other useful information for managing a club&#39;s
-finances.
+## Table of Contents
+1. [Role of the treasurer](#Role-of-the-treasurer)
+2. [Things to consider after appointing the treasurer]
+3. [Accounting stationery]
+4. [Bank accounts]
+5. [Cashbooks]
+6. [Bank reconciliation]
+7. [Creditors and debtors]
+8. [Petty cash]
+9. [Budget as a management tool]
+10. [Who should be involved in preparing the budget?]
+11. [Cash flow]
+12. [Preparing a budget]
+13. [Budgets and monitoring performance]
+14. [Budget items list]
+15. [Club budget template]
+16. [Methods of reporting]
+17. [Accounting systems]
+18. [Cash or accrual accounting]
+19. [Monthly report]
+20. [Budget-related report]
+21. [Annual financial report]
+22. [Annual income and expenditure statement]
+23. [Annual statement of assets and liabilities]
+24. [Using reports]
+25. [Cost of Goods Sold]
+26. [Delegating responsibility and control]
+27. [Purchasing control]
+28. [Depreciation]
+29. [Payroll]
+30. [WorkCover]
+31. [Insurance]
+32. [Tax]
+33. [Goods and Services Tax (GST)]
+34. [Non-profit sub-entities]
+35. [Fundraising activities treated as input taxed]
+36. [Pay As You Go (PAYG) system]
+37. [Withholding from employees]
+38. [Exemptions from withholding]
+39. [Reporting tax withheld]
+40. [Fringe Benefits Tax (FBT)]
+41. [Business Activity Statements (BAS)]
+42. [Employment records]
+43. [Superannuation Guarantee Levy]
+44. [Appointing the auditor]
+45. [Statutory requirements and other reporting compliance]
+46. [Pitfalls in money management]
+47. [Where does the money go?]
+48. [How can these faults be avoided?]
+49. [League/association financial requirements]
+50. [Checklist for managing your club’s finances]
+51. [Conclusion]
 
-Sections to be covered
-1. Role of the treasurer
-2. Things to consider after appointing the treasurer
-3. Accounting stationery
-4. Bank accounts
-5. Cashbooks
-6. Bank reconciliation
-7. Creditors and debtors
-8. Petty cash
-9. The budget as a management tool
-10. Who should be involved in preparing the budget?
-11. Cash flow
-12. Preparing a budget
-13. Budgets and monitoring performance
-14. Budget items list
-15. Club budget template
-16. Methods of reporting
-17. Accounting systems – accurate and timely information
-18. Cash or accrual accounting
-19. Monthly report
-20. Budget-related report
-21. Annual financial report
-22. Annual income and expenditure statement (also referred to as a statement of fi
-nancial performance)
-23. Annual statement of assets and liabilities (also referred to as a statement of
-financial position)
-24. Using reports
-25. Cost of Goods Sold (COGS)
-26. Delegating responsibility and control
-27. Purchasing control
-28. Depreciation
-29. Payroll
-30. WorkCover
-31. Insurance
-32. Tax
-33. Goods and Services Tax (GST)
-34. Non-profit sub-entities
-35. Fundraising activities treated as input taxed
+### Role of the treasurer
+The treasurer is the financial watchdog of a football club. With a keen eye for detail, the person commissioned with the role is trained rigorously follow and keep track of the money trail. A treasurer's functions usually vary from club to club, depending on its size and stature.
 
-36. Pay As You Go (PAYG) system
-37. Withholding from employees
-38. Exemptions from withholding
-39. Reporting tax withheld
-40. Fringe Benefits Tax (FBT)
-41. Business Activity Statements (BAS)
-42. Employment records
-43. Superannuation Guarantee Levy (SGL)
-44. Appointing the auditor
-45. Statutory requirements and other reporting compliance
-46. Pitfalls in money management
-47. Where does the money go?
-48. How can these faults be avoided?
-49. League/association financial requirements
-50. Checklist for managing your club’s finances
-51. Conclusion
-1. Role of the treasurer
-The treasurer is the financial watchdog of a football club. With a keen eye for detail, the
-person commissioned with the role is trained rigorously follow and keep track of the
-money trail. A treasurer&#39;s functions usually vary from club to club, depending on its size
-and stature.
 TREASURER RESPONSIBILITIES (can be made into graphics)
 PAYMENTS
 ➢ Making and receiving payments
@@ -681,3 +662,5 @@ football club. The efficiency and effectiveness of financial management can make
 break a club. It is vital that all stakeholders, particularly the club&#39;s treasurer, understand
 their roles in preserving the financial integrity of the club by fully accounting for every
 drop of its financial resources.
+
+> Written with [StackEdit](https://stackedit.io/).
