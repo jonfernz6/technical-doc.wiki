@@ -1,7 +1,7 @@
-#Club Management
+# Club Management
 Clubs are an integral part of the football ecosystem. This document on club management broadly includes key types of information your club may need to run its operation. It covers your club&#39;s members, staff and the local community. This document assists clubs by providing some ideas for fundraising, sponsorships and grants, as well as a look into general financial management and governance.
 
-##What is a Football Club?
+## What is a Football Club?
 ###Overview
 Football has transcended the sport. It has become a business, one that continues to
 grow exponentially through the years. The game now runs on numbers, and the
