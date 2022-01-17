@@ -46,11 +46,13 @@ If you are not signed up with an AWS account, first click on [Activate Your AWS 
 The following Python code consists of the four steps undertaken by the Lambda function:
 
  1. Parse out query string parameters
- 2. Contruct the body of the response object
- 3. Construct http response object
+ 2. Construct the body of the response object
+ 3. Construct HTTP response object
  4. Return the response object
  
  Copy the code below the following image and paste it in the *lambda_function.py* file in the *Code source* section under the **Code** tab of the  **Lambda > Functions>TransactionProcessor** page.
+
+![Python code for Lambda function.](https://github.com/jonfernz6/technical-doc/blob/main/api-lambda.png)
 
 
     import json
