@@ -1,4 +1,4 @@
-# Tutorial: Build a REST API with AWS API Gateway and Lambda with Python
+# Tutorial: Build a REST API with AWS API Gateway, Lambda and Python
 
 ## Overview
 API Gateway is a powerful AWS service that allows you to host a REST endpoint that is backed by an AWS service (in this case, Lambda). 
@@ -17,7 +17,7 @@ If you are not signed up with an AWS account, first click on [Activate Your AWS 
 ### Step-by-step guide
 * [Create a Lambda function](#Create-a-Lambda-function) 
 * [Code the Lambda function with Python](#Code-the-Lambda-function-with-Python)
-* Create an API with Lambda
+* Integrate API Gateway with Lambda
 * Test the API
 * Deploy the API
 * Clean-up the console
@@ -40,9 +40,7 @@ If you are not signed up with an AWS account, first click on [Activate Your AWS 
         
     c.  For  **Execution role** under **Permissions**, choose  **Create a new role with basic Lambda permissions**.
         
-    d.  For  **Role name**, enter a name for your role (for example,  `GetStartedLambdaIntegrationRole`).
-        
-    e.  Choose  **Create function**. 
+    d.  Choose  **Create function**. 
 
 ## Code the Lambda function with Python
 
