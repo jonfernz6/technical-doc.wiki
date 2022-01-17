@@ -43,7 +43,7 @@ If you are not signed up with an AWS account, first click on [Activate Your AWS 
     d.  Choose  **Create function**. 
 
 ## Code the Lambda function with Python
-The following Python code consists of four steps parsed into the Lambda function:
+The following Python code consists of the four steps undertaken by the Lambda function:
 
  1. Parse out query string parameters
  2. Contruct the body of the response object
@@ -51,6 +51,7 @@ The following Python code consists of four steps parsed into the Lambda function
  4. Return the response object
  
  Copy the code below the following image and paste it in the *lambda_function.py* file in the *Code source* section under the **Code** tab of the  **Lambda > Functions>TransactionProcessor** page.
+
 
     import json
     
