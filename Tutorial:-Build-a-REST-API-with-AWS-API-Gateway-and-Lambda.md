@@ -89,7 +89,7 @@ The following Python code consists of the four steps undertaken by the Lambda fu
 Click **Save** when done.
 
 ## Integrate API Gateway with Lambda
-Now that the Lambda function has been created, it is ready to be intergrated with the API Gateway to activate its API functionalities. The API is called with the Lambda function using a HTTP method.
+Now that the Lambda function has been created, it is ready to be intergrated with the API Gateway to activate its API functionalities. The API calls the Lambda function using an HTTP method.
 ### To create an API with our custom Lambda function
 
  1. Sign in to the API Gateway console at [https://console.aws.amazon.com/apigateway](https://console.aws.amazon.com/apigateway)
@@ -141,7 +141,7 @@ There are several ways you can test a deployed API. For GET requests using only 
 
 If everything is configured correctly, you will see a JSON response that has these same values mirrored like the image below.
 
-(SCREENSHOT JSON RETURN)
+![JSON return for API Gateway.](https://github.com/jonfernz6/technical-doc/blob/main/json.jpg)
 
 ## Clean-up
 If you do not need the resources you have created, it is best practice to delete them to avoid incurring unnecessary charges to your account. 
