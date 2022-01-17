@@ -49,6 +49,8 @@ If you are not signed up with an AWS account, first click on [Activate Your AWS 
 
 Copy the code below the following image and paste it in the *lambda_function.py* file in the *Code source* section under the **Code** tab of the  **Lambda > Functions>TransactionProcessor** page.
 
+![Python code for Lambda function](https://github.com/jonfernz6/technical-doc/blob/main/api-lambda.png)
+
 
     import json
     
