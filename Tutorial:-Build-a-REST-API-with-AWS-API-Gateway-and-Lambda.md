@@ -86,7 +86,7 @@ Copy the code below the following image and paste it in the *lambda_function.py*
 Click **Save** when done.
 
 ## Integrate API Gateway with Lambda
-Now that the Lambda function has been created, it is ready to be intergrated with the API Gateway to activate its API functionalities. The API calls the Lambda function using an HTTP method.
+Now that the Lambda function has been created, it is ready to be integrated with the API Gateway to activate its API functionalities. The API calls the Lambda function using an HTTP method.
 ### To create an API with our custom Lambda function
 
  1. Sign in to the API Gateway console at [https://console.aws.amazon.com/apigateway](https://console.aws.amazon.com/apigateway)
