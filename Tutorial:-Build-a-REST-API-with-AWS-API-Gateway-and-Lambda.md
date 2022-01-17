@@ -2,6 +2,7 @@
 
 ## Overview
 ![REST API with Lambda.](https://github.com/jonfernz6/technical-doc/blob/main/lambda-api.png)
+
 API Gateway is a powerful AWS service that allows you to host a REST endpoint that is backed by an AWS service (in this case, Lambda). 
 
 In this step-by-step tutorial, you will be guided on how to create a REST Endpoint using API Gateway. Requests are served by a Lambda function. We start by creating a Lambda function and coding up a basic handler using Python. 
@@ -44,16 +45,13 @@ If you are not signed up with an AWS account, first click on [Activate Your AWS 
     d.  Choose  **Create function**. 
 
 ## Code the Lambda function with Python
-The following Python code consists of the four steps undertaken by the Lambda function:
+The Python code consists of the four steps undertaken by the Lambda function:
 
- 1. Parse out query string parameters
- 2. Construct the body of the response object
- 3. Construct HTTP response object
- 4. Return the response object
+![REST API with Lambda.](https://github.com/jonfernz6/technical-doc/blob/main/lambda-api.png)
  
  Copy the code below the following image and paste it in the *lambda_function.py* file in the *Code source* section under the **Code** tab of the  **Lambda > Functions>TransactionProcessor** page.
 
-![Python code for Lambda function.](https://github.com/jonfernz6/technical-doc/blob/main/api-lambda.png)
+![Python process for Lambda function.](https://github.com/jonfernz6/technical-doc/blob/main/python-process.png)
 
 
     import json
