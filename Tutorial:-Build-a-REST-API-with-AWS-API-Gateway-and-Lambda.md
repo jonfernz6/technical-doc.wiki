@@ -1,6 +1,4 @@
-# Tutorial: Build a REST API with AWS API Gateway and Lambda 
-
-## Overview
+# Overview
 ![REST API with Lambda.](https://github.com/jonfernz6/technical-doc/blob/main/lambda-api.png)
 
 API Gateway is a powerful AWS service that allows you to host a REST endpoint that is backed by an AWS service (in this case, Lambda). 
