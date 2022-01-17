@@ -43,7 +43,7 @@ If you are not signed up with an AWS account, first click on [Activate Your AWS 
     d.  Choose  **Create function**. 
 
 ## Code the Lambda function with Python
-### The Python code consists of the four steps undertaken by the Lambda function
+### The Python code consists of four steps undertaken by the Lambda function
 ![Python process for Lambda function.](https://github.com/jonfernz6/technical-doc/blob/main/python-process.png)
 
 
