@@ -1,16 +1,17 @@
 # Tutorial: Build a REST API with AWS API Gateway and Lambda 
 
 ## Overview
+![REST API with Lambda.](https://github.com/jonfernz6/technical-doc/blob/main/lambda-api.png)
 API Gateway is a powerful AWS service that allows you to host a REST endpoint that is backed by an AWS service (in this case, Lambda). 
 
-In this step-by-step tutorial, you will be guided on how to create a REST Endpoint using API Gateway. Requests are served by a Lambda function. We start by creating a Lambda function and coding up a basic handler using Python (code below). 
+In this step-by-step tutorial, you will be guided on how to create a REST Endpoint using API Gateway. Requests are served by a Lambda function. We start by creating a Lambda function and coding up a basic handler using Python. 
 
 From there, we create a API Gateway resource that acts as a public-facing REST Endpoint, which will be attached to the previously created Lambda function. 
 
 Finally, we will test the configuration by invoking the REST endpoint through the browser and verify that the Lambda serves the content back.
 
 ### Prerequisites
-The serverless tutorial assumes that you are familiar with the [AWS Console](https://aws.amazon.com/) and that you have the necessary IAM permissions set up.
+This serverless tutorial assumes that you are familiar with the [AWS Console](https://aws.amazon.com/) and that you have the necessary IAM permissions set up.
 
 If you are not signed up with an AWS account, first click on [Activate Your AWS Account](https://aws.amazon.com/premiumsupport/knowledge-center/create-and-activate-aws-account/) and then [Create Your First IAM Admin User](https://docs.aws.amazon.com/IAM/latest/UserGuide/getting-started_create-admin-group.html) to follow detailed instructions on how to get started.
 
