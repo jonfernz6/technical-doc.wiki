@@ -45,13 +45,11 @@ If you are not signed up with an AWS account, first click on [Activate Your AWS 
     d.  Choose  **Create function**. 
 
 ## Code the Lambda function with Python
-The Python code consists of the four steps undertaken by the Lambda function:
-
-![REST API with Lambda.](https://github.com/jonfernz6/technical-doc/blob/main/lambda-api.png)
- 
- Copy the code below the following image and paste it in the *lambda_function.py* file in the *Code source* section under the **Code** tab of the  **Lambda > Functions>TransactionProcessor** page.
-
+#$$The Python code consists of the four steps undertaken by the Lambda function
 ![Python process for Lambda function.](https://github.com/jonfernz6/technical-doc/blob/main/python-process.png)
+
+
+Copy the code below the following image and paste it in the *lambda_function.py* file in the *Code source* section under the **Code** tab of the  **Lambda > Functions>TransactionProcessor** page.
 
 
     import json
