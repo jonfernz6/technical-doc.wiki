@@ -1,1 +1,3 @@
-Welcome to the technical-doc wiki!
+Welcome to Jonathan Fernandez's Wiki page!
+
+You can find some of my recent technical and business writing samples here.
