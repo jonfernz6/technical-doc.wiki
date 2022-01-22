@@ -76,26 +76,28 @@ Under **Origin** > **Origin domain**, click on the **Choose origin domain** sear
 
 A default **Name** will be chosen for your origin (*eg: my-s3-tutorial-test12345.s3.us-east-1.amazonaws.com*). Leave it as default for this tutorial.
 
-As best practice, it is recommended to channel public access to the S3 bucket via CloudFront. 
+As best practice, it is recommended to channel public access to the S3 bucket via CloudFront by using origin access identity (OAI). 
 
-Under **S3 bucket access**, select **Yes use OAI (bucket can restrict access to only CloudFront.
+Under **S3 bucket access**, select **Yes use OAI (bucket can restrict access to only CloudFront**.
 
 Select **Create new OAI** to generate an OAI.
 
 Under **Bucket policy** select **Yes, update the bucket policy**. This will automatically update the selected S3 bucket policy to allow traffic only through CloudFront. 
 
-There are some really useful features as you scroll down such as **Default cache behavior**, **Cache key and origin requests**, **Function associations** and **Settings**. Each of these functions plays a significant role in how CloudFront handles distribution.
+There are some really useful CloudFront features as you scroll down such as **Default cache behavior**, **Cache key and origin requests**, **Function associations** and **Settings**. Each of these functions plays a significant role in how CloudFront handles distribution.
 
 We are going to leave all the other settings as default for this tutorial. 
 
 Select **Create distribution**.
 
 ## Load the webpage
-CloudFront takes a few minutes to deploy all the configurations. Once it is completed, you will see its status change from *In Progress* to *Deployed*.
+CloudFront takes a few minutes to deploy all the configurations. Once it is completed, you will see its status change from *Deploying* to *Deployed*.
 
 ![Deploy CloudFront](https://github.com/jonfernz6/technical-doc/blob/main/cloudfront-deploying.jpg)
 
 We have created an endpoint using S3 and we have configured CloudFront as the CDN to deliver the content. Now it is time to test whether it works by copying and pasting CloudFront's distributed domain name and appending it with */index.html* (eg: *https://dhwywz0wmv2np.cloudfront.net/index.html*) in your favored web browser.
+
+Press **Enter**.
 
 Your web browser should return *Hello World!* like the image below.
 
