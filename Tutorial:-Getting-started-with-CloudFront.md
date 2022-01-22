@@ -38,12 +38,11 @@ Once you are signed into the Amazon S3 console, click the **Create bucket** butt
 
 ![Create S3 bucket](https://github.com/jonfernz6/technical-doc/blob/main/cloudfront-tutorial-s3-create-bucket.jpg)
 
-Under **Bucket Name**, enter a unique name *(eg: my-s3-tutorial-[EnterUserName)*. 
+Under **Bucket name**, enter a unique name *(eg: my-s3-tutorial-[EnterUserName)*. 
 
 For **Region**, choose a region that is closest to you. You are free to pick any region but opting for a region closest to you would optimize latency and avoid extra costs.
 
-Next, we need to modify the S3 bucket from its default settings from private to public to make the content publicly accessible. 
-
+Next, we need to modify the default settings of your S3 bucket from private to public to make the content publicly accessible. 
 
 Scroll down to **Block Public Access setting for this bucket** and untick **Block *all* public access**. You will be prompted with a warning message. Tick the box to acknowledge.
 
@@ -59,13 +58,13 @@ After creating the bucket you will return to the S3 dashboard. Look for the buck
 
 Select **Upload** then **Add files**. Select the HTML file that we created earlier.
 
-When you scroll down you will see other useful S3 functions such as **Destination**, **Permissions** and **Properties**. Leave the settings as default.
+When you scroll down you will see other useful S3 functions such as **Destination**, **Permissions** and **Properties**. Leave those settings as default.
 
-Click on **Upload**.
+Click **Upload**.
 
 
 ## Create a CloudFront distribution
-Now that your S3 bucket contains content, we can configure Amazon CloudFront to deliver that HTML file as a static webpage users all around the world. 
+Now that your S3 bucket contains content, we can configure Amazon CloudFront to deliver that HTML file as a static webpage to users all around the world. 
 
 Click [here](https://aws.amazon.com/cloudfront/) to open the management console in a new browser tab. Find and select **Amazon Cloudfront** in the search bar.
 
