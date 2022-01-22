@@ -1,13 +1,13 @@
 # Overview
 CloudFront is an Amazon Web Services (AWS) native Content Delivery Network (CDN) service that serves static and dynamic content at lightning speeds to **users all around the world** *(pro tip: If you see those emboldened words in your AWS certification exam, look for Cloudfront among your answer choices)*.
 
-Cloudfront is a refined finely-tuned tool that leverages Amazon's globally-distributed data centers to cache and deliver data, videos, applications and APIs using edge locations closest to users.
+Cloudfront is a finely-tuned propagation tool that leverages Amazon's globally-distributed data centers to cache and deliver data, videos, applications and APIs using edge locations closest to users.
 
 If the edge location does not already contain the requested content, CloudFront would fetch the data from an origin and cache it at the edge location en route to delivering it to the user. Among the AWS services that serve as a CloudFront origin are Amazon S3 buckets, Amazon EC2 instances, Amazon Elastic Load Balancer, etc.
 
 This tutorial will guide you on how to create your content using a simple "Hello World" HTML file and store it in an Amazon S3 bucket. We will configure the S3 bucket to act the CloudFront origin. 
 
-Finally, we will test whether the content is being properly distributed by using the CloudFront URL in a web browser.
+Finally, we will test whether the content is being properly distributed by using the CloudFront domain name in a web browser.
 
 
 ## Prerequisites
@@ -16,7 +16,7 @@ This tutorial assumes that you are familiar with the [AWS Console](https://aws.a
 If you are not signed up with an AWS account, first click on [Activate Your AWS Account](https://aws.amazon.com/premiumsupport/knowledge-center/create-and-activate-aws-account/) and then [Create Your First IAM Admin User](https://docs.aws.amazon.com/IAM/latest/UserGuide/getting-started_create-admin-group.html) to follow detailed instructions on how to get started.
 
 ## Step-by-step guide
-* [Create content and store in S3](#Create-content-in-S3)
+* [Create content and store in S3](#Create-content-and-store-in-S3)
 * [Create a CloudFront distribution](#Create-a-CloudFront-distribution)
 * [Load the website](#Load-the-website)
 * [Clean-up the console](#Clean-up-the-console)
@@ -30,7 +30,7 @@ Let's begin by creating a simple HTML file to serve a static webpage. Using any 
 	    </head>  <body> Hello World! 
 	    </body>
 	</html>
-Click [here](https://s3.console.aws.amazon.com/s3/) to open the Amazon S3 dashboard, where we will create an S3 bucket to store the HTML file that we just created. 
+Click [here](https://s3.console.aws.amazon.com/s3/) to open the AWS console and use the search bar to find the S3 dashboard, where we will create an S3 bucket to store the HTML file that we just created. 
 
 Once you are signed into the Amazon S3 console, click the **Create Bucket** button. 
 
@@ -84,11 +84,13 @@ We are going to leave all the other settings as default for this tutorial.
 
 Select **Create distribution**.
 
+## Load the website
 CloudFront takes a few minutes to deploy all the configurations. Once it is completed, you will see its status change from *In Progress* to *Deployed*.
 
-## Load the website
+We have created an endpoint using S3 and we have configured CloudFront as the CDN to deliver the content. Now it is time to test whether it works by copying and pasting CloudFront's distributed domain name and appending it with */index.html* (eg: *https://dhwywz0wmv2np.cloudfront.net/index.html*) in your favored web browser.
+
+Your web browser should return *Hello World!* like the image below.
 
 
-
-## Clean-up the console
+## Clean up the console
 If you do not need the resources you created, it is best practice to delete them to avoid incurring unnecessary charges to your account. First, disable CloudFront, then empty your S3 bucket before deleting it.
