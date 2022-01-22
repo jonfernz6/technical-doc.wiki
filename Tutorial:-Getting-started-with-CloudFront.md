@@ -89,8 +89,10 @@ We are going to leave all the other settings as default for this tutorial.
 
 Select **Create distribution**.
 
-## Load the website
+## Load the webpage
 CloudFront takes a few minutes to deploy all the configurations. Once it is completed, you will see its status change from *In Progress* to *Deployed*.
+
+![Deploy CloudFront](https://github.com/jonfernz6/technical-doc/blob/main/cloudfront-deploying.jpg)
 
 We have created an endpoint using S3 and we have configured CloudFront as the CDN to deliver the content. Now it is time to test whether it works by copying and pasting CloudFront's distributed domain name and appending it with */index.html* (eg: *https://dhwywz0wmv2np.cloudfront.net/index.html*) in your favored web browser.
 
