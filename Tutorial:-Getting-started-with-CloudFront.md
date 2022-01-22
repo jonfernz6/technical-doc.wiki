@@ -1,7 +1,7 @@
 # Overview
 CloudFront is an Amazon Web Services (AWS) native Content Delivery Network (CDN) service that serves static and dynamic content at lightning speeds to **users all around the world** *(pro tip: If you see those emboldened words in your AWS certification exam, look for Cloudfront among your answer choices)*.
 
-Cloudfront is a refined finely-tuned tool that leverages Amazon's globally-distributed data centers to cache and deliver data, videos, applications and APIs using edge locations closest users.
+Cloudfront is a refined finely-tuned tool that leverages Amazon's globally-distributed data centers to cache and deliver data, videos, applications and APIs using edge locations closest to users.
 
 If the edge location does not already contain the requested content, CloudFront would fetch the data from an origin and cache it at the edge location en route to delivering it to the user. Among the AWS services that serve as a CloudFront origin are Amazon S3 buckets, Amazon EC2 instances, Amazon Elastic Load Balancer, etc.
 
@@ -11,7 +11,7 @@ Finally, we will test whether the content is being properly distributed by using
 
 
 ## Prerequisites
-This serverless tutorial assumes that you are familiar with the [AWS Console](https://aws.amazon.com/) and that have the necessary IAM permissions set up.
+This tutorial assumes that you are familiar with the [AWS Console](https://aws.amazon.com/) and that have the necessary IAM permissions set up.
 
 If you are not signed up with an AWS account, first click on [Activate Your AWS Account](https://aws.amazon.com/premiumsupport/knowledge-center/create-and-activate-aws-account/) and then [Create Your First IAM Admin User](https://docs.aws.amazon.com/IAM/latest/UserGuide/getting-started_create-admin-group.html) to follow detailed instructions on how to get started.
 
@@ -22,7 +22,7 @@ If you are not signed up with an AWS account, first click on [Activate Your AWS 
 * [Clean-up the console](#Clean-up-the-console)
 
 ## Create content and store in S3
-Let's begin by creating a simple HTML file to serve a static webpage. Using any text editor on your local machine *(eg: **Notepad** on Windows)*, copy and paste the HTML code below and save the file as *index.html*.
+Let's begin by creating a simple HTML file to serve a static webpage. Using any text editor on your local machine *(eg: **Notepad** on Windows, **TextEdit** on Mac)*, copy and paste the HTML code below and save the file as *index.html*.
 
     <!DOCTYPE html>  
     <html>  
