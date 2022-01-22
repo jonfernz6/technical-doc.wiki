@@ -42,10 +42,10 @@ For **Region**, choose a region that is closest to you. You are free to pick any
 
 Next, we need to modify the S3 bucket from its default settings from private to public to make the content publicly accessible. 
 
-![s3 policy warning](https://github.com/jonfernz6/technical-doc/blob/main/s3-bucket-warning-message.jpg)
-
 
 Scroll down to **Block Public Access setting for this bucket** and untick **Block *all* public access**. You will be prompted with a warning message. Tick the box to acknowledge.
+
+![s3 policy warning](https://github.com/jonfernz6/technical-doc/blob/main/s3-bucket-warning-message.jpg)
 
 When you scroll down you will see other useful features for your S3 bucket such as **Object Ownership**, **Bucket Versioning**, **Tags**, **Default Encryption** and **Advanced Settings**. 
 
