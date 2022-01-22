@@ -34,7 +34,7 @@ Let's begin by creating a simple HTML file to serve as a static webpage. Using a
 	</html>
 Click [here](https://s3.console.aws.amazon.com/s3/) to open the AWS console and use the search bar to find the S3 dashboard, where we will create an S3 bucket to store the HTML file that we just created. 
 
-Once you are signed into the Amazon S3 console, click the **Create Bucket** button. 
+Once you are signed into the Amazon S3 console, click the **Create bucket** button. 
 
 ![Create S3 bucket](https://github.com/jonfernz6/technical-doc/blob/main/cloudfront-tutorial-s3-create-bucket.jpg)
 
