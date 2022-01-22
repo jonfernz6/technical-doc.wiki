@@ -34,13 +34,16 @@ Click [here](https://s3.console.aws.amazon.com/s3/) to open the AWS console and 
 
 Once you are signed into the Amazon S3 console, click the **Create Bucket** button. 
 
->***(INSERT S3 bucket screenshot)***
+![Create S3 bucket](https://github.com/jonfernz6/technical-doc/blob/main/cloudfront-tutorial-s3-create-bucket.jpg)
 
 Under **Bucket Name**, enter a unique name *(eg: my-s3-tutorial-[EnterUserName)*. 
 
 For **Region**, choose a region that is closest to you. You are free to pick any region but opting for a region closest to you would optimize latency and avoid extra costs.
 
-Next, we need to modify the S3 bucket from its default private settings to public to make the content publicly accessible. 
+Next, we need to modify the S3 bucket from its default settings from private to public to make the content publicly accessible. 
+
+![s3 policy warning](https://github.com/jonfernz6/technical-doc/blob/main/s3-bucket-warning-message.jpg)
+
 
 Scroll down to **Block Public Access setting for this bucket** and untick **Block *all* public access**. You will be prompted with a warning message. Tick the box to acknowledge.
 
@@ -68,6 +71,8 @@ Click on **Create distribution**.
 
 Under **Origin** > **Origin domain**, click on the **Choose origin domain** search bar and select your S3 bucket.
 
+![CloudFront config](https://github.com/jonfernz6/technical-doc/blob/main/cloudfront-configuration.jpg)
+
 A default **Name** will be chosen for your origin (*eg: my-s3-tutorial-test12345.s3.us-east-1.amazonaws.com*). Leave it as default for this tutorial.
 
 As best practice, it is recommended to channel public access to the S3 bucket via CloudFront. 
@@ -90,6 +95,8 @@ CloudFront takes a few minutes to deploy all the configurations. Once it is comp
 We have created an endpoint using S3 and we have configured CloudFront as the CDN to deliver the content. Now it is time to test whether it works by copying and pasting CloudFront's distributed domain name and appending it with */index.html* (eg: *https://dhwywz0wmv2np.cloudfront.net/index.html*) in your favored web browser.
 
 Your web browser should return *Hello World!* like the image below.
+
+![Hello World](https://github.com/jonfernz6/technical-doc/blob/main/hello-world.jpg)
 
 
 ## Clean up the console
