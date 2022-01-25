@@ -1,5 +1,5 @@
 # Overview
-CloudFront is an Amazon Web Services (AWS) native Content Delivery Network (CDN) service that serves static and dynamic content at lightning speeds to **users all around the world**. 
+CloudFront is an Amazon Web Services (AWS) Content Delivery Network (CDN) service that serves static and dynamic content at lightning speeds to **users all around the world**. 
 
 > *Pro tip: If you see those emboldened words in your AWS certification exam, look out for *CloudFront* among your mutiple choice answers*.
 
@@ -13,7 +13,7 @@ Finally, we will test whether the content is being properly distributed by using
 
 
 ## Prerequisites
-This tutorial assumes that you are familiar with the [AWS Console](https://aws.amazon.com/) and that have the necessary IAM permissions set up.
+This tutorial assumes that you are familiar with the [AWS Console](https://aws.amazon.com/) and have the necessary IAM permissions set up.
 
 If you are not signed up with an AWS account, first click on [Activate Your AWS Account](https://aws.amazon.com/premiumsupport/knowledge-center/create-and-activate-aws-account/) and then [Create Your First IAM Admin User](https://docs.aws.amazon.com/IAM/latest/UserGuide/getting-started_create-admin-group.html) to follow detailed instructions on how to get started.
 
