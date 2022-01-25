@@ -1,11 +1,15 @@
 # Overview
 ![REST API with Lambda.](https://github.com/jonfernz6/technical-doc/blob/main/lambda-api.png)
 
-API Gateway is a powerful AWS service that allows you to host a REST endpoint that is backed by an AWS service (in this case, Lambda). 
+Imagine a service that acts as a revolving door for all your API functionalities in AWS. That is how Amazon API Gateway fundamentally operates.
 
-In this step-by-step tutorial, you will be guided on how to create a REST Endpoint using API Gateway. Requests are served by a Lambda function. We start by creating a Lambda function and coding up a basic handler using Python. 
+API Gateway is a versatile utility that enables developers to create, publish and monitor APIs that handle workloads between clients and AWS services at scale.
 
-From there, we create a API Gateway resource that acts as a public-facing REST Endpoint, which will be attached to the previously created Lambda function. 
+In this step-by-step tutorial, you will learn how to create a REST Endpoint using API Gateway, with Lambda serving requests at the backend. 
+
+We start by creating a Lambda function using Python as the basic handler. 
+
+From there, we create an API Gateway resource that acts as a public-facing REST Endpoint, which will be attached to the Lambda function. 
 
 Finally, we will test the configuration by invoking the REST endpoint through the browser and verify that the Lambda serves the content back.
 
