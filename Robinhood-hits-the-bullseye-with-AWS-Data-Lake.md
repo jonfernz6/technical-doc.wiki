@@ -4,6 +4,7 @@ And expanded, they did. In the first three years of **Robinhood’s** inception 
 
 Most fintech start-ups find it easier to lay the groundwork by deploying monoliths. This was especially true for **Robinhood**, who had begun their journey with a paper thin DevOps team of only two engineers. However, as the company grew in stature, so did their team.
 
+![Robinhood's Early Challenges](https://github.com/jonfernz6/technical-doc/blob/main/Robinhood-challenges.jpg)
 
 By 2016, they started to realize the limitations of their tightly-coupled storage and compute architecture. They were using **Amazon Elasticsearch (Open Search Service)** and **Amazon Redshift** as their analytics and data warehouse solutions. As the app started storing data in the realm of petabytes, their early architecture struggled to cope. So instead of spending more money scaling up a system that was fast going out-of-date, Robinhood opted to future-proof themselves by building an environment that could expand in tandem with the company’s rapid growth. 
 
